@@ -9520,6 +9520,20 @@
     "<root>/4B4E07DC/profile":
       tags:
         - save
+"Dance Dance Revolution Universe 2 (Xbox 360)":
+  files:
+    "<root>/*/4B4E07E7/00000001":
+      tags:
+        - save
+    "<root>/*/4B4E07E7/Headers/00000001":
+      tags:
+        - save
+    "<root>/4B4E07E7/00000001":
+      tags:
+        - save
+    "<root>/4B4E07E7/profile":
+      tags:
+        - save
 "Dance Dance Revolution Universe 3 (Xbox 360)":
   files:
     "<root>/*/4B4E07EF/00000001":
@@ -9600,20 +9614,6 @@
       tags:
         - save
     "<root>/4B4E081E/profile":
-      tags:
-        - save
-"Dancing Stage Universe 2 (Xbox 360)":
-  files:
-    "<root>/*/4B4E07E7/00000001":
-      tags:
-        - save
-    "<root>/*/4B4E07E7/Headers/00000001":
-      tags:
-        - save
-    "<root>/4B4E07E7/00000001":
-      tags:
-        - save
-    "<root>/4B4E07E7/profile":
       tags:
         - save
 "Dante's Inferno (Xbox 360)":

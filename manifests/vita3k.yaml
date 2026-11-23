@@ -1364,11 +1364,6 @@
     "<root>/ux0/user/*/savedata/PCSG00389":
       tags:
         - save
-"Binding of Isaac, The - Rebirth (Vita)":
-  files:
-    "<root>/ux0/user/*/savedata/PCSG00740":
-      tags:
-        - save
 "Biohazard - Revelations 2 (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00594":
@@ -3227,6 +3222,9 @@
       tags:
         - save
     "<root>/ux0/user/*/savedata/PCSE00124":
+      tags:
+        - save
+    "<root>/ux0/user/*/savedata/PCSG00037":
       tags:
         - save
 "Don't Die, Mr Robot (Vita)":
@@ -9287,6 +9285,9 @@
         - save
 "OMG HD Zombies! (Vita)":
   files:
+    "<root>/ux0/user/*/savedata/PCSB00326":
+      tags:
+        - save
     "<root>/ux0/user/*/savedata/PCSE00275":
       tags:
         - save
@@ -9972,13 +9973,11 @@
     "<root>/ux0/user/*/savedata/PCSG00277":
       tags:
         - save
-"Phantom Breaker - Battle Grounds - Frau Additional Pack (Vita)":
+"Phantom Breaker : Battlegrounds (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSB00583":
       tags:
         - save
-"Phantom Breaker : Battlegrounds (Vita)":
-  files:
     "<root>/ux0/user/*/savedata/PCSE00458":
       tags:
         - save
@@ -10118,6 +10117,9 @@
         - save
 "PixelJunk Monsters Ultimate HD (Vita)":
   files:
+    "<root>/ux0/user/*/savedata/PCSB00393":
+      tags:
+        - save
     "<root>/ux0/user/*/savedata/PCSE00307":
       tags:
         - save
@@ -10126,6 +10128,9 @@
         - save
 "PixelJunk Shooter Ultimate (Vita)":
   files:
+    "<root>/ux0/user/*/savedata/PCSB00548":
+      tags:
+        - save
     "<root>/ux0/user/*/savedata/PCSE00451":
       tags:
         - save
@@ -10493,6 +10498,9 @@
     "<root>/ux0/user/*/savedata/PCSE00389":
       tags:
         - save
+    "<root>/ux0/user/*/savedata/PCSE00416":
+      tags:
+        - save
 "Puyo Puyo Tetris (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00224":
@@ -10767,6 +10775,9 @@
       tags:
         - save
     "<root>/ux0/user/*/savedata/PCSE00277":
+      tags:
+        - save
+    "<root>/ux0/user/*/savedata/PCSG00363":
       tags:
         - save
     "<root>/ux0/user/*/savedata/PCSH00118":
@@ -13653,14 +13664,14 @@
     "<root>/ux0/user/*/savedata/PCSG00637":
       tags:
         - save
-"Taiko no Tatsujin V Demo (Vita)":
-  files:
-    "<root>/ux0/user/*/savedata/PCSG90175":
-      tags:
-        - save
 "Taiko no Tatsujin V Version (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00551":
+      tags:
+        - save
+"Taiko no Tatsujin V Version demo (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90175":
       tags:
         - save
 "Taishou Mebiusline Teito Bibouroku Hare (Vita)":
@@ -13881,6 +13892,9 @@
       tags:
         - save
     "<root>/ux0/user/*/savedata/PCSE00507":
+      tags:
+        - save
+    "<root>/ux0/user/*/savedata/PCSG00740":
       tags:
         - save
 "The Bridge (Vita)":
@@ -15414,6 +15428,9 @@
       tags:
         - save
     "<root>/ux0/user/*/savedata/PCSD00015":
+      tags:
+        - save
+    "<root>/ux0/user/*/savedata/PCSF00181":
       tags:
         - save
 "Waking Violet (Vita)":

@@ -7133,6 +7133,14 @@
     "<root>/slater.*":
       tags:
         - save
+"Snatcher (ScummVM)":
+  files:
+    "<root>/snatcher-*.*":
+      tags:
+        - save
+    "<root>/snatcher.*":
+      tags:
+        - save
 "Sniper and spotter being patriotic (ScummVM)":
   files:
     "<root>/sniperpatriotic-*.*":
