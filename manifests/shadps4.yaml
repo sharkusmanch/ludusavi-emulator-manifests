@@ -18928,6 +18928,14 @@
     "<root>/savedata/*/CUSA40617":
       tags:
         - save
+"Arcade Archives DIRT DASH (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA59908":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA59908":
+      tags:
+        - save
 "Arcade Archives DON DOKO DON (PS4)":
   files:
     "<root>/home/*/savedata/CUSA40989":
@@ -43740,6 +43748,14 @@
     "<root>/savedata/*/CUSA35214":
       tags:
         - save
+"Breaking Gates (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA58268":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA58268":
+      tags:
+        - save
 "Breakneck City (PS4)":
   files:
     "<root>/home/*/savedata/CUSA30405":
@@ -45632,6 +45648,20 @@
     "<root>/savedata/*/CUSA43738":
       tags:
         - save
+"Bunker (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60172":
+      tags:
+        - save
+    "<root>/home/*/savedata/CUSA60173":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60172":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60173":
+      tags:
+        - save
 "Bunker 22 (PS4)":
   files:
     "<root>/home/*/savedata/CUSA54279":
@@ -45660,20 +45690,6 @@
       tags:
         - save
     "<root>/savedata/*/CUSA55912":
-      tags:
-        - save
-"Bunker Tidy Up (PS4)":
-  files:
-    "<root>/home/*/savedata/CUSA60172":
-      tags:
-        - save
-    "<root>/home/*/savedata/CUSA60173":
-      tags:
-        - save
-    "<root>/savedata/*/CUSA60172":
-      tags:
-        - save
-    "<root>/savedata/*/CUSA60173":
       tags:
         - save
 "Bunkers 1944 FPS (PS4)":
@@ -53348,6 +53364,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA25228":
+      tags:
+        - save
+"Captain Tideborne and the Siren's Call (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60470":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60470":
       tags:
         - save
 "Captain Toonhead Vs. The Punks from Outer Space (PS4)":
@@ -61062,6 +61086,20 @@
     "<root>/savedata/*/CUSA58865":
       tags:
         - save
+"Clubbed Seal (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60509":
+      tags:
+        - save
+    "<root>/home/*/savedata/CUSA60512":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60509":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60512":
+      tags:
+        - save
 "Clue (PS4)":
   files:
     "<root>/home/*/savedata/CUSA45177":
@@ -64670,6 +64708,22 @@
     "<root>/savedata/*/CUSA53108":
       tags:
         - save
+"Cozy Cats Hunt (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60502":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60502":
+      tags:
+        - save
+"Cozy Christmas Jigsaw Puzzles (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60346":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60346":
+      tags:
+        - save
 "Cozy Claw Machine (PS4)":
   files:
     "<root>/home/*/savedata/CUSA56252":
@@ -66310,6 +66364,20 @@
     "<root>/savedata/*/CUSA47211":
       tags:
         - save
+"Croc's World Construction Kit 3 (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60267":
+      tags:
+        - save
+    "<root>/home/*/savedata/CUSA60268":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60267":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60268":
+      tags:
+        - save
 "Croc's World Run (PS4)":
   files:
     "<root>/home/*/savedata/CUSA15132":
@@ -67204,6 +67272,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA45302":
+      tags:
+        - save
+"Crystals Of Irm (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA59400":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA59400":
       tags:
         - save
 "Cthulhu Mythos ADV Lunatic Whispers & The Isle Of Ubohoth (PS4)":
@@ -68512,6 +68588,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA50331":
+      tags:
+        - save
+"Cyber Lab (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60475":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60475":
       tags:
         - save
 "Cyber Mission (PS4)":
@@ -91374,6 +91458,14 @@
     "<root>/savedata/*/CUSA45582":
       tags:
         - save
+"Elder Gate (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60510":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60510":
+      tags:
+        - save
 "Eldest Souls (PS4)":
   files:
     "<root>/home/*/savedata/CUSA27286":
@@ -107393,7 +107485,13 @@
     "<root>/home/*/savedata/CUSA58378":
       tags:
         - save
+    "<root>/home/*/savedata/CUSA60518":
+      tags:
+        - save
     "<root>/savedata/*/CUSA58378":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60518":
       tags:
         - save
 "Foxy's Coin Hunt (PS4)":
@@ -108870,6 +108968,14 @@
     "<root>/savedata/*/CUSA02396":
       tags:
         - save
+"Frozen Rune (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60476":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60476":
+      tags:
+        - save
 "Fruit Mountain (PS4)":
   files:
     "<root>/home/*/savedata/CUSA47973":
@@ -109380,6 +109486,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA47723":
+      tags:
+        - save
+"Full Throttle all American Racing (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA59919":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA59919":
       tags:
         - save
 "Full Void (PS4)":
@@ -114174,6 +114288,14 @@
     "<root>/savedata/*/CUSA42461":
       tags:
         - save
+"Gemgrit (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60467":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60467":
+      tags:
+        - save
 "Gemini: Heroes Reborn (PS4)":
   files:
     "<root>/home/*/savedata/CUSA02352":
@@ -117008,6 +117130,32 @@
     "<root>/savedata/*/CUSA49715":
       tags:
         - save
+"Glowjar (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60259":
+      tags:
+        - save
+    "<root>/home/*/savedata/CUSA60260":
+      tags:
+        - save
+    "<root>/home/*/savedata/CUSA60261":
+      tags:
+        - save
+    "<root>/home/*/savedata/CUSA60262":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60259":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60260":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60261":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60262":
+      tags:
+        - save
 "GluMe (PS4)":
   files:
     "<root>/home/*/savedata/CUSA58229":
@@ -118402,6 +118550,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA52628":
+      tags:
+        - save
+"Golf Orbit (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA59902":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA59902":
       tags:
         - save
 "Golf Up (PS4)":
@@ -120284,6 +120440,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA49413":
+      tags:
+        - save
+"Grass Rush (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60496":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60496":
       tags:
         - save
 "Grave Danger (PS4)":
@@ -122922,14 +123086,6 @@
       tags:
         - save
     "<root>/savedata/*/CUSA60098":
-      tags:
-        - save
-"HAPPY WEEKEND (PS4)":
-  files:
-    "<root>/home/*/savedata/CUSA59533":
-      tags:
-        - save
-    "<root>/savedata/*/CUSA59533":
       tags:
         - save
 "HARDCORE MECHA (PS4)":
@@ -128370,6 +128526,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA52890":
+      tags:
+        - save
+"Hidden Depths (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60477":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60477":
       tags:
         - save
 "Hidden Dogs (PS4)":
@@ -139174,6 +139338,14 @@
     "<root>/savedata/*/CUSA41035":
       tags:
         - save
+"Jeff Run (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60379":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60379":
+      tags:
+        - save
 "Jelly & Toast (PS4)":
   files:
     "<root>/home/*/savedata/CUSA53194":
@@ -140852,6 +141024,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA51339":
+      tags:
+        - save
+"Jungle Shoot (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60323":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60323":
       tags:
         - save
 "Junkster (PS4)":
@@ -150164,6 +150344,14 @@
     "<root>/savedata/*/CUSA34232":
       tags:
         - save
+"Legend of Hand (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60121":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60121":
+      tags:
+        - save
 "Legend of Ixtona (PS4)":
   files:
     "<root>/home/*/savedata/CUSA33262":
@@ -151384,6 +151572,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA16545":
+      tags:
+        - save
+"Lethal Love (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60328":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60328":
       tags:
         - save
 "Lethal VR (PS4)":
@@ -154112,6 +154308,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA46243":
+      tags:
+        - save
+"Loop Dash (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60487":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60487":
       tags:
         - save
 "Loop8: Summer of Gods (PS4)":
@@ -156958,14 +157162,6 @@
       tags:
         - save
     "<root>/savedata/*/CUSA16038":
-      tags:
-        - save
-"MELON PARKER -We are Whatever Club!- (PS4)":
-  files:
-    "<root>/home/*/savedata/CUSA57478":
-      tags:
-        - save
-    "<root>/savedata/*/CUSA57478":
       tags:
         - save
 "MELTY BLOOD ARCHIVES (PS4)":
@@ -172074,6 +172270,14 @@
     "<root>/savedata/*/CUSA57421":
       tags:
         - save
+"Moses & Plato - Last Train to Clawville (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA57533":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA57533":
+      tags:
+        - save
 "Mosquito Simulator (PS4)":
   files:
     "<root>/home/*/savedata/CUSA57031":
@@ -176798,6 +177002,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA24754":
+      tags:
+        - save
+"NEVER A PENALTY (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60322":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60322":
       tags:
         - save
 "NEW GAME! -THE CHALLENGE STAGE!- (PS4)":
@@ -200918,6 +201130,14 @@
     "<root>/savedata/*/CUSA51956":
       tags:
         - save
+"Pottery Simulator: Kiln & Brush (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60514":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60514":
+      tags:
+        - save
 "Power Pointer (PS4)":
   files:
     "<root>/home/*/savedata/CUSA53403":
@@ -204642,6 +204862,14 @@
     "<root>/savedata/*/CUSA40853":
       tags:
         - save
+"Push & Bloom (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60193":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60193":
+      tags:
+        - save
 "Push Me Pull You (PS4)":
   files:
     "<root>/home/*/savedata/CUSA04502":
@@ -205302,6 +205530,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA35501":
+      tags:
+        - save
+"Pyramid Platformer - The Gem Heist (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60474":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60474":
       tags:
         - save
 "Pyramid Quest (PS4)":
@@ -216474,6 +216710,14 @@
     "<root>/savedata/*/CUSA09959":
       tags:
         - save
+"Rhell: Warped Worlds & Troubled Times (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60433":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60433":
+      tags:
+        - save
 "Rhythm 'n Bullets (PS4)":
   files:
     "<root>/home/*/savedata/CUSA27672":
@@ -222716,6 +222960,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA52082":
+      tags:
+        - save
+"S.E.X. Project: Simulated Emotional Xenotech (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60498":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60498":
       tags:
         - save
 "S.H.A.D.O.W - The Heart in Chernobyl (PS4)":
@@ -236486,6 +236738,14 @@
     "<root>/savedata/*/CUSA27591":
       tags:
         - save
+"Silly Fox Mini Golf (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60456":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60456":
+      tags:
+        - save
 "Silly Polly Beast (PS4)":
   files:
     "<root>/home/*/savedata/CUSA56434":
@@ -239512,7 +239772,7 @@
     "<root>/savedata/*/CUSA46846":
       tags:
         - save
-"Smartopus: IQ Quest (PS4)":
+"Smartopus:IQ Quest (PS4)":
   files:
     "<root>/home/*/savedata/CUSA60307":
       tags:
@@ -242330,6 +242590,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA60301":
+      tags:
+        - save
+"Sort Them Cars: Sorting Simulator (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60381":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60381":
       tags:
         - save
 "SortCraft (PS4)":
@@ -253956,6 +254224,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA13418":
+      tags:
+        - save
+"Super Night Riders S1 (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60115":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60115":
       tags:
         - save
 "Super Ninja Hero VR (PS4)":
@@ -277588,6 +277864,14 @@
     "<root>/savedata/*/CUSA52784":
       tags:
         - save
+"The Samurai Quest (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60480":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60480":
+      tags:
+        - save
 "The Savior's Gang (PS4)":
   files:
     "<root>/home/*/savedata/CUSA15820":
@@ -282318,7 +282602,7 @@
     "<root>/savedata/*/CUSA60434":
       tags:
         - save
-"Tidy Up: Electronic Store Simulator (PS4)":
+"Tidy Up: Electronic Store (PS4)":
   files:
     "<root>/home/*/savedata/CUSA60181":
       tags:
@@ -287756,6 +288040,14 @@
     "<root>/savedata/*/CUSA59019":
       tags:
         - save
+"Treetop Trials (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60330":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60330":
+      tags:
+        - save
 "Trek to Yomi (PS4)":
   files:
     "<root>/home/*/savedata/CUSA26156":
@@ -291956,6 +292248,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA16659":
+      tags:
+        - save
+"Ultramarinos Simulator: A Village Shop Tycoon (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA60387":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60387":
       tags:
         - save
 "Ultratron (PS4)":
@@ -302630,7 +302930,7 @@
     "<root>/savedata/*/CUSA54541":
       tags:
         - save
-"What Do You Meme? The Video Game (PS4)":
+"What Do You Meme (PS4)":
   files:
     "<root>/home/*/savedata/CUSA59948":
       tags:
@@ -309900,10 +310200,16 @@
     "<root>/home/*/savedata/CUSA16148":
       tags:
         - save
+    "<root>/home/*/savedata/CUSA60507":
+      tags:
+        - save
     "<root>/savedata/*/CUSA16139":
       tags:
         - save
     "<root>/savedata/*/CUSA16148":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA60507":
       tags:
         - save
 "Yooka-Laylee and the Impossible Lair DEMO (PS4)":
@@ -316224,6 +316530,14 @@
     "<root>/savedata/*/CUSA32475":
       tags:
         - save
+"めろんぱーかー ～キミがなんでも部の部長さん！～ (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA57478":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA57478":
+      tags:
+        - save
 "もっと！にゅ～パズ松さん ～新品卒業計画～ (PS4)":
   files:
     "<root>/home/*/savedata/CUSA17345":
@@ -320656,6 +320970,14 @@
       tags:
         - save
     "<root>/savedata/*/CUSA32528":
+      tags:
+        - save
+"ハッピーウィークエンド (PS4)":
+  files:
+    "<root>/home/*/savedata/CUSA59533":
+      tags:
+        - save
+    "<root>/savedata/*/CUSA59533":
       tags:
         - save
 "ハッピーウィークエンド 体験版 (PS4)":

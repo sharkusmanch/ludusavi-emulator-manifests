@@ -18348,16 +18348,25 @@
         - save
 "DiRT 3 (PS3)":
   files:
+    "<root>/dev_hdd0/home/*/savedata/BLUS30724*":
+      tags:
+        - save
     "<root>/dev_hdd0/home/*/savedata/NPEB00848*":
       tags:
         - save
     "<root>/dev_hdd0/home/*/savedata/NPUB30680*":
       tags:
         - save
+    "<root>/dev_hdd0/savedata/vmc/BLUS30724_mc?.VM1":
+      tags:
+        - save
     "<root>/dev_hdd0/savedata/vmc/NPEB00848_mc?.VM1":
       tags:
         - save
     "<root>/dev_hdd0/savedata/vmc/NPUB30680_mc?.VM1":
+      tags:
+        - save
+    "<root>/savestates/BLUS30724":
       tags:
         - save
     "<root>/savestates/NPEB00848":
@@ -18730,19 +18739,10 @@
     "<root>/dev_hdd0/home/*/savedata/BLJM60362*":
       tags:
         - save
-    "<root>/dev_hdd0/home/*/savedata/BLUS30724*":
-      tags:
-        - save
     "<root>/dev_hdd0/savedata/vmc/BLJM60362_mc?.VM1":
       tags:
         - save
-    "<root>/dev_hdd0/savedata/vmc/BLUS30724_mc?.VM1":
-      tags:
-        - save
     "<root>/savestates/BLJM60362":
-      tags:
-        - save
-    "<root>/savestates/BLUS30724":
       tags:
         - save
 "Dirt 3 - Complete Edition (PS3)":

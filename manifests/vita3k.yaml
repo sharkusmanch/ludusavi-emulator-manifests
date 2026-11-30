@@ -2527,6 +2527,9 @@
     "<root>/ux0/user/*/savedata/PCSB00892":
       tags:
         - save
+    "<root>/ux0/user/*/savedata/PCSE00803":
+      tags:
+        - save
 "DYNASTY WARRIORS 8: Xtreme Legends Complete Edition (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSB00509":
@@ -3602,9 +3605,6 @@
         - save
 "Dynasty Warriors 8 - Empires - Free Alliances Version (Vita)":
   files:
-    "<root>/ux0/user/*/savedata/PCSE00803":
-      tags:
-        - save
     "<root>/ux0/user/*/savedata/PCSH00193":
       tags:
         - save
@@ -4889,6 +4889,9 @@
     "<root>/ux0/user/*/savedata/PCSE01283":
       tags:
         - save
+    "<root>/ux0/user/*/savedata/PCSG01027":
+      tags:
+        - save
 "GaiamTV (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSE00329":
@@ -5337,11 +5340,6 @@
 "Gundam Conquest V (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00657":
-      tags:
-        - save
-"Gundemoniums (Vita)":
-  files:
-    "<root>/ux0/user/*/savedata/PCSG01027":
       tags:
         - save
 "Gunhouse (Vita)":
@@ -8765,12 +8763,10 @@
     "<root>/ux0/user/*/savedata/PCSB01321":
       tags:
         - save
-    "<root>/ux0/user/*/savedata/PCSG01256":
+    "<root>/ux0/user/*/savedata/PCSE01361":
       tags:
         - save
-"Necrosphere Deluxe (Vita)":
-  files:
-    "<root>/ux0/user/*/savedata/PCSE01361":
+    "<root>/ux0/user/*/savedata/PCSG01256":
       tags:
         - save
 "Need For Speed Most Wanted (Vita)":
@@ -9692,9 +9688,14 @@
     "<root>/ux0/user/*/savedata/PCSG00728":
       tags:
         - save
-"Owaru sekai to birthday (Vita)":
+"Owaru Sekai to Birthday (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00967":
+      tags:
+        - save
+"Owaru Sekai to Birthday Demo (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90257":
       tags:
         - save
 "POLARA (Vita)":
@@ -11627,9 +11628,6 @@
     "<root>/ux0/user/*/savedata/PCSB01153":
       tags:
         - save
-    "<root>/ux0/user/*/savedata/PCSG01101":
-      tags:
-        - save
 "Samurai Warriors - Chronicles 3 (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSB00806":
@@ -12434,14 +12432,12 @@
     "<root>/ux0/user/*/savedata/PCSC00040":
       tags:
         - save
+    "<root>/ux0/user/*/savedata/PCSF00020":
+      tags:
+        - save
 "Smart as (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSF00216":
-      tags:
-        - save
-"Smart as... (Vita)":
-  files:
-    "<root>/ux0/user/*/savedata/PCSF00020":
       tags:
         - save
 "SnagFilms (Vita)":
@@ -12726,13 +12722,11 @@
     "<root>/ux0/user/*/savedata/PCSG00128":
       tags:
         - save
-"Squareboy vs Bullies - Arena Edition (Vita)":
+"Squareboy vs Bullies: Arena Edition (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSB01158":
       tags:
         - save
-"Squareboy vs Bullies: Arena Edition (Vita)":
-  files:
     "<root>/ux0/user/*/savedata/PCSE01151":
       tags:
         - save
@@ -14555,6 +14549,11 @@
     "<root>/ux0/user/*/savedata/PCSG00752":
       tags:
         - save
+"Touhou Soujinengi V Demo (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90252":
+      tags:
+        - save
 "Toukiden - Kiwami (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSH00110":
@@ -14742,9 +14741,14 @@
     "<root>/ux0/user/*/savedata/PCSG01025":
       tags:
         - save
-"Tsumikui: Sen no Noroi, Sen no Inori for V (Vita)":
+"Tsumikui ~Sen no Noroi, Sen no Inori~ for V (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG01019":
+      tags:
+        - save
+"Tsumikui ~Sen no Noroi, Sen no Inori~ for V Demo (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90272":
       tags:
         - save
 "Tsurugi no Machi no Ihoujin - Kuro no Kyuuden - Black Palace - Escario Members Portrait Set (Vita)":
@@ -16338,6 +16342,11 @@
 "√Letter Last Answer (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG01238":
+      tags:
+        - save
+"サムライスピリッツ零 SPECIAL (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG01101":
       tags:
         - save
 "チェルシーさんは7の魔神をブッ殺さねばならない。 (Vita)":
