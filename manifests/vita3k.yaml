@@ -1707,6 +1707,9 @@
     "<root>/ux0/user/*/savedata/PCSE00376":
       tags:
         - save
+    "<root>/ux0/user/*/savedata/PCSG00197":
+      tags:
+        - save
 "CRACKLE (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSE00222":
@@ -2428,6 +2431,9 @@
     "<root>/ux0/user/*/savedata/PCSB00861":
       tags:
         - save
+    "<root>/ux0/user/*/savedata/PCSE00755":
+      tags:
+        - save
 "DISTRAINT: Deluxe Edition (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSB01165":
@@ -3072,9 +3078,6 @@
         - save
 "Digimon Story Cyber Sleuth (Vita)":
   files:
-    "<root>/ux0/user/*/savedata/PCSE00755":
-      tags:
-        - save
     "<root>/ux0/user/*/savedata/PCSG00516":
       tags:
         - save
@@ -5817,6 +5820,11 @@
     "<root>/ux0/user/*/savedata/PCSE00846":
       tags:
         - save
+"Hitotsu Tobashi Ren'ai V Demo (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90158":
+      tags:
+        - save
 "Hitotsu Tobashi Ren’ai V (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00506":
@@ -6309,6 +6317,11 @@
     "<root>/ux0/user/*/savedata/PCSG01297":
       tags:
         - save
+"IxSHE Tell 体験版 (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90333":
+      tags:
+        - save
 "J-STARS Victory VS+ (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSB00713":
@@ -6585,6 +6598,11 @@
 "Kajiri Kamui Kagura: Akebono no Hikari (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00172":
+      tags:
+        - save
+"Kajiri Kamui Kagura: Akebono no Hikari Demo (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90072":
       tags:
         - save
 "Kakusansei Million Arthur (Vita)":
@@ -7015,14 +7033,19 @@
     "<root>/ux0/user/*/savedata/PCSG00609":
       tags:
         - save
+"Kurogane Kaikitan -Senya Ichiya- (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG00417":
+      tags:
+        - save
+"Kurogane Kaikitan -Senya Ichiya- Demo (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90129":
+      tags:
+        - save
 "Kurogane Kaikitan: Ichigoichie (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00641":
-      tags:
-        - save
-"Kurogane Kaikitan: Senya Ichiya (Vita)":
-  files:
-    "<root>/ux0/user/*/savedata/PCSG90129":
       tags:
         - save
 "L'Phalcia no Genei (Vita)":
@@ -8464,9 +8487,6 @@
     "<root>/ux0/user/*/savedata/PCSH00194":
       tags:
         - save
-    "<root>/ux0/user/*/savedata/PCSH00244":
-      tags:
-        - save
 "Mr. Pumpkin no Fushigi na Tabi (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00799":
@@ -8475,6 +8495,9 @@
 "Mr.Pumpkin Adventure (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSE01002":
+      tags:
+        - save
+    "<root>/ux0/user/*/savedata/PCSH00244":
       tags:
         - save
 "Ms. Germinator (Vita)":
@@ -10712,6 +10735,11 @@
     "<root>/ux0/user/*/savedata/PCSG01222":
       tags:
         - save
+"Raishi -Konpeki no Shou- Demo (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90217":
+      tags:
+        - save
 "Rally Copters (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSB00896":
@@ -11344,6 +11372,9 @@
     "<root>/ux0/user/*/savedata/PCSE01113":
       tags:
         - save
+    "<root>/ux0/user/*/savedata/PCSG01101":
+      tags:
+        - save
 "SAMURAI WARRIORS 4 Empires (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSE00827":
@@ -11578,6 +11609,11 @@
 "Saka Agari Hurricane Portable (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00906":
+      tags:
+        - save
+"Saka Agari Hurricane Portable Demo (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90235":
       tags:
         - save
 "Saka-Ban (Vita)":
@@ -12174,13 +12210,11 @@
     "<root>/ux0/user/*/savedata/PCSE00923":
       tags:
         - save
-"Shutshimi (Vita)":
+"Shütshimi (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSB00807":
       tags:
         - save
-"Shütshimi (Vita)":
-  files:
     "<root>/ux0/user/*/savedata/PCSE00705":
       tags:
         - save
@@ -13174,7 +13208,7 @@
     "<root>/ux0/user/*/savedata/PCSH10004":
       tags:
         - save
-"Super Robot Taisen V - Premium Anime Song & Sound Edition (Vita)":
+"Super Robot Taisen V Premium Anime Song & Sound Edition (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00974":
       tags:
@@ -13182,6 +13216,11 @@
 "Super Robot Taisen X (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG01128":
+      tags:
+        - save
+"Super Robot Taisen X Premium Anime Song & Sound Edition (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG01129":
       tags:
         - save
 "Super Robot Wars V (Vita)":
@@ -13192,11 +13231,6 @@
 "Super Robot Wars X (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSH10089":
-      tags:
-        - save
-"Super Robot Wars X Premium Anime Song & Sound Edition (Vita)":
-  files:
-    "<root>/ux0/user/*/savedata/PCSG01129":
       tags:
         - save
 "Super Skull Smash Go! 2 Turbo (Vita)":
@@ -13676,6 +13710,11 @@
 "Taishou Mebiusline: Vitable (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00726":
+      tags:
+        - save
+"Taishou Mebiusline: Vitable Demo (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90197":
       tags:
         - save
 "Taishou x Alice: All in One (Vita)":
@@ -15790,6 +15829,11 @@
     "<root>/ux0/user/*/savedata/PCSG00463":
       tags:
         - save
+"XBLAZE LOST : MEMORIES - Demo - (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG99020":
+      tags:
+        - save
 "XBlaze - Code - Embryo (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSB00745":
@@ -16058,14 +16102,14 @@
     "<root>/ux0/user/*/savedata/PCSE00310":
       tags:
         - save
-"ZANKI ZERO DIGITAL SOUNDTRACK BONUS TRACK (Vita)":
-  files:
-    "<root>/ux0/user/*/savedata/PCSG01228":
-      tags:
-        - save
 "Zanki Zero Demo (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG90316":
+      tags:
+        - save
+"Zanki Zero Special Soundtrack Extend Ver. (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG01228":
       tags:
         - save
 "Zanki Zero: Last Beginning (Vita)":
@@ -16344,11 +16388,6 @@
     "<root>/ux0/user/*/savedata/PCSG01238":
       tags:
         - save
-"サムライスピリッツ零 SPECIAL (Vita)":
-  files:
-    "<root>/ux0/user/*/savedata/PCSG01101":
-      tags:
-        - save
 "チェルシーさんは7の魔神をブッ殺さねばならない。 (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00837":
@@ -16362,10 +16401,5 @@
 "初音ミク -Project DIVA- f TRIAL EDITION (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG90038":
-      tags:
-        - save
-"大正メビウスライン Vitable 体験版 (Vita)":
-  files:
-    "<root>/ux0/user/*/savedata/PCSG90197":
       tags:
         - save

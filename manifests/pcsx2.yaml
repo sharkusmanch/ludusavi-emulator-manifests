@@ -793,14 +793,14 @@
     "<root>/*/B?SLUS-20570*":
       tags:
         - save
+"Aa Megami-sama [Best Collection] (PS2)":
+  files:
+    "<root>/*/B?SLPS-25894*":
+      tags:
+        - save
 "Aa Megami-sama [Holy Box] (PS2)":
   files:
     "<root>/*/B?SLPS-25742*":
-      tags:
-        - save
-"Aa Megami-sama [PlayStation2 the Best] (PS2)":
-  files:
-    "<root>/*/B?SLPS-25894*":
       tags:
         - save
 "Aa Megami-sama [Standard Edition] (PS2)":
@@ -1664,7 +1664,12 @@
     "<root>/*/B?SLPM-62022*":
       tags:
         - save
-"Angelique Trois - Aizouban [KOEI The Best] (PS2)":
+"Angelique Trois - Aizouban (PS2)":
+  files:
+    "<root>/*/B?SLPM-65044*":
+      tags:
+        - save
+"Angelique Trois - Aizouban [KOEI Summer Chance 2002] (PS2)":
   files:
     "<root>/*/B?SLPM-65159*":
       tags:
@@ -1676,9 +1681,6 @@
         - save
 "Angelique Trois - Aizouban [Koei The Best] (PS2)":
   files:
-    "<root>/*/B?SLPM-65044*":
-      tags:
-        - save
     "<root>/*/B?SLPM-65541*":
       tags:
         - save
@@ -1705,6 +1707,11 @@
 "Anime Battle - Rekka no Honoo - Flame of Recca - Final Burning [Limited Edition] (PS2)":
   files:
     "<root>/*/B?SLPM-65604*":
+      tags:
+        - save
+"Anime Battle - Rekka no Honoo - Flame of Recca - Final Burning [Standard Edition] (PS2)":
+  files:
+    "<root>/*/B?SLPM-65605*":
       tags:
         - save
 "Anime Eikaiwa - 15 Shounen Hyouryuuki - Hitomi no Naka no Shounen (PS2)":
@@ -1800,7 +1807,7 @@
     "<root>/*/B?SLES-53571*":
       tags:
         - save
-"Ao no Mamade (PS2)":
+"Ao no Mamade [Standard Edition] (PS2)":
   files:
     "<root>/*/B?SLPM-65736*":
       tags:
@@ -2499,14 +2506,14 @@
     "<root>/*/B?SLPM-65625*":
       tags:
         - save
-"Asobi ni Iku yo! Chikyuu Pinch no Kon'yaku Sengen (PS2)":
-  files:
-    "<root>/*/B?SLPM-66457*":
-      tags:
-        - save
 "Asobi ni Iku yo! Chikyuu Pinch no Kon'yaku Sengen [Genteiban] (PS2)":
   files:
     "<root>/*/B?SLPM-66456*":
+      tags:
+        - save
+"Asobi ni Iku yo! Chikyuu Pinch no Kon'yaku Sengen [Standard Edition] (PS2)":
+  files:
+    "<root>/*/B?SLPM-66457*":
       tags:
         - save
 "Assault Suits Valken (PS2)":
@@ -2948,7 +2955,7 @@
     "<root>/*/B?SLPS-25818*":
       tags:
         - save
-"Bakumatsu Renka - Karyuu Kenshiden [Genteiban] (PS2)":
+"Bakumatsu Renka - Karyuu Kenshiden Miyabi no Tamatebako [Limited Edition] (PS2)":
   files:
     "<root>/*/B?SLPS-25817*":
       tags:
@@ -6229,15 +6236,17 @@
     "<root>/*/B?SLPS-20230*":
       tags:
         - save
-    "<root>/*/B?SLPS-20283*":
-      tags:
-        - save
     "<root>/*/B?SLUS-20742*":
       tags:
         - save
 "Chulip [Super Best Collection] (PS2)":
   files:
     "<root>/*/B?SLPS-20471*":
+      tags:
+        - save
+"Chulip [Victor the BEST] (PS2)":
+  files:
+    "<root>/*/B?SLPS-20283*":
       tags:
         - save
 "Chuuka na Janshi - Tenhoo Painyan [Collector's Edition] (PS2)":
@@ -7199,7 +7208,7 @@
     "<root>/*/B?SLES-50843*":
       tags:
         - save
-"Crazy BUMP's - Kattobi Car Battle! (PS2)":
+"Crazy BUMP's - Kattobi Car Battle! [SYSCOM GAME GALLERY] (PS2)":
   files:
     "<root>/*/B?SLPM-62188*":
       tags:
@@ -7849,10 +7858,12 @@
         - save
 "Dai Senryaku VII - Exceed (PS2)":
   files:
-    "<root>/*/B?SLPS-25953*":
+    "<root>/*/B?SLUS-21352*":
       tags:
         - save
-    "<root>/*/B?SLUS-21352*":
+"Dai Senryaku VII - Exceed [SystemSoft Selection] (PS2)":
+  files:
+    "<root>/*/B?SLPS-25953*":
       tags:
         - save
 "Daisan Teikoku Koubouki - Aufstieg und Fall des dritten Reiches (PS2)":
@@ -8413,14 +8424,14 @@
     "<root>/*/B?SLUS-29108*":
       tags:
         - save
+"Def Jam - Fight for NY [EA BEST HITS] (PS2)":
+  files:
+    "<root>/*/B?SLPM-66463*":
+      tags:
+        - save
 "Def Jam - Fight for NY [EA:SY! 1980] (PS2)":
   files:
     "<root>/*/B?SLPM-55078*":
-      tags:
-        - save
-"Def Jam - Fight for NY [PlayStation2 the Best] (PS2)":
-  files:
-    "<root>/*/B?SLPM-66463*":
       tags:
         - save
 "Def Jam - Vendetta (PS2)":
@@ -10145,7 +10156,7 @@
     "<root>/*/B?SLPM-65615*":
       tags:
         - save
-"Dokapon DX [Asmik Ace Best Series] (PS2)":
+"Dokapon DX [Asmik Tokudane Series] (PS2)":
   files:
     "<root>/*/B?SLPM-66053*":
       tags:
@@ -10158,7 +10169,7 @@
     "<root>/*/B?SLUS-21778*":
       tags:
         - save
-"Dokapon Kingdom [Best Price] (PS2)":
+"Dokapon Kingdom [STING the Best] (PS2)":
   files:
     "<root>/*/B?SLPM-55115*":
       tags:
@@ -10606,6 +10617,9 @@
         - save
 "Dragon Quest Characters - Toruneko no Daibouken 3 (PS2)":
   files:
+    "<root>/*/B?SCPS-51013*":
+      tags:
+        - save
     "<root>/*/B?SLPM-62199*":
       tags:
         - save
@@ -11320,11 +11334,6 @@
       tags:
         - save
     "<root>/*/B?SLES-50275*":
-      tags:
-        - save
-"EA Sports Rugby 08 (PS2)":
-  files:
-    "<root>/*/B?SLPM-66836*":
       tags:
         - save
 "EA Sports Rugby 2004 (PS2)":
@@ -14155,7 +14164,7 @@
     "<root>/*/B?SLPM-66254*":
       tags:
         - save
-"Finding Nemo [Yuke's The Best] (PS2)":
+"Finding Nemo [Yuke's the Best] (PS2)":
   files:
     "<root>/*/B?SLPM-65655*":
       tags:
@@ -15487,12 +15496,12 @@
     "<root>/*/B?SLPM-65716*":
       tags:
         - save
-"Gakkou o Tsukurou - Happy Days!! (PS2)":
+"Gakkou o Tsukurou!! - Happy Days (PS2)":
   files:
     "<root>/*/B?SLPS-25471*":
       tags:
         - save
-"Gakkou o Tsukurou - Happy Days!! [Best Collection] (PS2)":
+"Gakkou o Tsukurou!! - Happy Days [Best Collection] (PS2)":
   files:
     "<root>/*/B?SLPS-25598*":
       tags:
@@ -20401,14 +20410,14 @@
     "<root>/*/B?SLPS-20039*":
       tags:
         - save
-"Idol Janshi R - Jan-Guru Project (PS2)":
-  files:
-    "<root>/*/B?SLPS-25183*":
-      tags:
-        - save
 "Idol Janshi R - Jan-Guru Project [Limited Edition] (PS2)":
   files:
     "<root>/*/B?SLPS-25182*":
+      tags:
+        - save
+"Idol Janshi R - Jan-Guru Project [Standard Edition] (PS2)":
+  files:
+    "<root>/*/B?SLPS-25183*":
       tags:
         - save
 "Idol Janshi Suchie-Pai 3 Remix [With Art Collection Mode] (PS2)":
@@ -22758,14 +22767,14 @@
     "<root>/*/B?SLPM-66587*":
       tags:
         - save
-"Kashimashi! - Girl Meets Girl (PS2)":
-  files:
-    "<root>/*/B?SLPS-25622*":
-      tags:
-        - save
 "Kashimashi! - Girl Meets Girl [Limited Edition] (PS2)":
   files:
     "<root>/*/B?SLPS-25621*":
+      tags:
+        - save
+"Kashimashi! - Girl Meets Girl [Standard Edition] (PS2)":
+  files:
+    "<root>/*/B?SLPS-25622*":
       tags:
         - save
 "Kashimashi! Girl Meets Girl [Best Collection] (PS2)":
@@ -23121,9 +23130,6 @@
     "<root>/*/B?SLPM-65781*":
       tags:
         - save
-    "<root>/*/B?SLPM-74223*":
-      tags:
-        - save
     "<root>/*/B?SLUS-21119*":
       tags:
         - save
@@ -23139,6 +23145,9 @@
         - save
 "Kessen III [PlayStation2 the Best] (PS2)":
   files:
+    "<root>/*/B?SLPM-74223*":
+      tags:
+        - save
     "<root>/*/B?SLPM-74231*":
       tags:
         - save
@@ -23425,11 +23434,6 @@
     "<root>/*/B?SLPM-66802*":
       tags:
         - save
-"Kin'iro no Corda 2 (PS2)":
-  files:
-    "<root>/*/B?SLPM-66700*":
-      tags:
-        - save
 "Kin'iro no Corda 2 Anchor [Premium Box] (PS2)":
   files:
     "<root>/*/B?SLPM-66834*":
@@ -23440,9 +23444,19 @@
     "<root>/*/B?SLPM-66835*":
       tags:
         - save
+"Kin'iro no Corda 2 [KOEI The Best] (PS2)":
+  files:
+    "<root>/*/B?SLPM-55249*":
+      tags:
+        - save
 "Kin'iro no Corda 2 [Premium Box] (PS2)":
   files:
     "<root>/*/B?SLPM-66699*":
+      tags:
+        - save
+"Kin'iro no Corda 2 [Standard Edition] (PS2)":
+  files:
+    "<root>/*/B?SLPM-66700*":
       tags:
         - save
 "Kin'iro no Corda 3 (PS2)":
@@ -23452,9 +23466,6 @@
         - save
 "Kin'iro no Corda [KOEI The Best] (PS2)":
   files:
-    "<root>/*/B?SLPM-55249*":
-      tags:
-        - save
     "<root>/*/B?SLPM-66424*":
       tags:
         - save
@@ -24169,10 +24180,12 @@
         - save
 "Kokoro no Tobira (PS2)":
   files:
-    "<root>/*/B?SLPM-66161*":
+    "<root>/*/B?SLPS-25349*":
       tags:
         - save
-    "<root>/*/B?SLPS-25349*":
+"Kokoro no Tobira [Best Hit Selection] (PS2)":
+  files:
+    "<root>/*/B?SLPM-66161*":
       tags:
         - save
 "Kokoro no Tobira [Collector's Edition] (PS2)":
@@ -25953,10 +25966,12 @@
     "<root>/*/B?SLES-54248*":
       tags:
         - save
-    "<root>/*/B?SLPM-66600*":
+    "<root>/*/B?SLUS-21476*":
       tags:
         - save
-    "<root>/*/B?SLUS-21476*":
+"Madden NFL '07 [English] (PS2)":
+  files:
+    "<root>/*/B?SLPM-66600*":
       tags:
         - save
 "Madden NFL '07 [Hall of Fame Edition] (PS2)":
@@ -25966,10 +25981,12 @@
         - save
 "Madden NFL '08 (PS2)":
   files:
-    "<root>/*/B?SLPM-66837*":
+    "<root>/*/B?SLUS-21638*":
       tags:
         - save
-    "<root>/*/B?SLUS-21638*":
+"Madden NFL '08 [English] (PS2)":
+  files:
+    "<root>/*/B?SLPM-66837*":
       tags:
         - save
 "Madden NFL '09 (PS2)":
@@ -26096,10 +26113,12 @@
         - save
 "Maestro Music 2, The (PS2)":
   files:
-    "<root>/*/B?SLPM-62077*":
+    "<root>/*/B?SLPM-62078*":
       tags:
         - save
-    "<root>/*/B?SLPM-62078*":
+"Maestro Music 2, The [with Controller] (PS2)":
+  files:
+    "<root>/*/B?SLPM-62077*":
       tags:
         - save
 "Mafia (PS2)":
@@ -26613,7 +26632,7 @@
     "<root>/*/B?SLPS-25614*":
       tags:
         - save
-"Mai-Hime [Limited Edition] (PS2)":
+"Mai-Hime [Deluxe Pack] (PS2)":
   files:
     "<root>/*/B?SLPS-25507*":
       tags:
@@ -26860,10 +26879,12 @@
     "<root>/*/B?SLPM-55005*":
       tags:
         - save
+"Mana Khemia 2 - Ochita Gakuen to Renkinjutsushi Tachi [Gust Best Price] (PS2)":
+  files:
     "<root>/*/B?SLPM-55114*":
       tags:
         - save
-"Mana-Khemia - Gakuen no Renkinjutsu Shitachi [Best Version] (PS2)":
+"Mana-Khemia - Gakuen no Renkinjutsu Shitachi [Gust Best Price] (PS2)":
   files:
     "<root>/*/B?SLPM-66994*":
       tags:
@@ -26963,6 +26984,8 @@
     "<root>/*/B?SLPS-20129*":
       tags:
         - save
+"Marl de Jigsaw [Nippon-ichi Software the Best] (PS2)":
+  files:
     "<root>/*/B?SLPS-20284*":
       tags:
         - save
@@ -30642,15 +30665,17 @@
     "<root>/*/B?SLES-53463*":
       tags:
         - save
-    "<root>/*/B?SLPM-66510*":
-      tags:
-        - save
     "<root>/*/B?SLUS-21241*":
       tags:
         - save
 "NHL 06 [Demo] (PS2)":
   files:
     "<root>/*/B?SLUS-29154*":
+      tags:
+        - save
+"NHL 06 [English] (PS2)":
+  files:
+    "<root>/*/B?SLPM-66510*":
       tags:
         - save
 "NHL 07 (PS2)":
@@ -30782,10 +30807,12 @@
     "<root>/*/B?SLES-55252*":
       tags:
         - save
-    "<root>/*/B?SLPS-25925*":
+    "<root>/*/B?SLUS-21763*":
       tags:
         - save
-    "<root>/*/B?SLUS-21763*":
+"NHL 2K9 [English] (PS2)":
+  files:
+    "<root>/*/B?SLPS-25925*":
       tags:
         - save
 "NHL FaceOff 2001 (PS2)":
@@ -32355,7 +32382,7 @@
     "<root>/*/B?SLPM-66539*":
       tags:
         - save
-"Nobunaga no Yabou Online - Tappi no Shou (PS2)":
+"Nobunaga no Yabou Online - Hiryuu no Shou (PS2)":
   files:
     "<root>/*/B?SLPM-65783*":
       tags:
@@ -35144,14 +35171,14 @@
     "<root>/*/B?SLPS-25354*":
       tags:
         - save
+"Panzer Front - Ausf.B [ebkore] (PS2)":
+  files:
+    "<root>/*/B?SLPS-25417*":
+      tags:
+        - save
 "Panzer Front Ausf.B (PS2)":
   files:
     "<root>/*/B?SLES-52984*":
-      tags:
-        - save
-"Panzer Front Ausf.B [ebKore] (PS2)":
-  files:
-    "<root>/*/B?SLPS-25417*":
       tags:
         - save
 "Panzer Frony - Ausf. B [Trial] (PS2)":
@@ -39343,10 +39370,12 @@
     "<root>/*/B?SLES-53912*":
       tags:
         - save
-    "<root>/*/B?SLPM-66509*":
+    "<root>/*/B?SLUS-21368*":
       tags:
         - save
-    "<root>/*/B?SLUS-21368*":
+"Rugby 06 [English] (PS2)":
+  files:
+    "<root>/*/B?SLPM-66509*":
       tags:
         - save
 "Rugby 08 (PS2)":
@@ -39358,6 +39387,11 @@
       tags:
         - save
     "<root>/*/B?SLUS-21640*":
+      tags:
+        - save
+"Rugby 08 [English] (PS2)":
+  files:
+    "<root>/*/B?SLPM-66836*":
       tags:
         - save
 "Rugby 08 [English] [EA:SY! 1980] (PS2)":
@@ -43115,24 +43149,19 @@
     "<root>/*/B?SCES-53931*":
       tags:
         - save
-"Shinseiki Evangelion - Ayanami Ikusai Keikaku with Asuka Hokan Keikaku (PS2)":
-  files:
-    "<root>/*/B?SLPM-65340*":
-      tags:
-        - save
 "Shinseiki Evangelion - Ayanami Ikusai Keikaku with Asuka Hokan Keikaku [Broccoli Best Quality] (PS2)":
   files:
     "<root>/*/B?SLPM-66097*":
       tags:
         - save
-"Shinseiki Evangelion - Ayanami Ikusei Keikaku with Asuka Hokan Keikaku (PS2)":
+"Shinseiki Evangelion - Ayanami Ikusai Keikaku with Asuka Hokan Keikaku [Standard Edition] (PS2)":
   files:
-    "<root>/*/B?SLPM-65334*":
+    "<root>/*/B?SLPM-65340*":
       tags:
         - save
-"Shinseiki Evangelion - Koutetsu no Girlfriend 2nd (PS2)":
+"Shinseiki Evangelion - Ayanami Ikusei Keikaku with Asuka Hokan Keikaku [Limited Edition] (PS2)":
   files:
-    "<root>/*/B?SLPM-65867*":
+    "<root>/*/B?SLPM-65334*":
       tags:
         - save
 "Shinseiki Evangelion - Koutetsu no Girlfriend 2nd [Broccoli Best Quality] (PS2)":
@@ -43140,7 +43169,12 @@
     "<root>/*/B?SLPM-66315*":
       tags:
         - save
-"Shinseiki Evangelion - Koutetsu no Girlfriend [Special Edition] (PS2)":
+"Shinseiki Evangelion - Koutetsu no Girlfriend 2nd [Standard Edition] (PS2)":
+  files:
+    "<root>/*/B?SLPM-65867*":
+      tags:
+        - save
+"Shinseiki Evangelion - Koutetsu no Girlfriend Special Version (PS2)":
   files:
     "<root>/*/B?SLPM-66336*":
       tags:
@@ -46542,6 +46576,14 @@
     "<root>/*/B?SLUS-29057*":
       tags:
         - save
+"Spider Man 2 [TAITO BEST] (PS2)":
+  files:
+    "<root>/*/B?SLPM-66121*":
+      tags:
+        - save
+    "<root>/*/B?TCPS-10127*":
+      tags:
+        - save
 "Spider-Man (PS2)":
   files:
     "<root>/*/B?SLES-50812*":
@@ -46596,14 +46638,6 @@
       tags:
         - save
     "<root>/*/B?TCPS-10092*":
-      tags:
-        - save
-"Spider-Man 2 [TAITO BEST] (PS2)":
-  files:
-    "<root>/*/B?SLPM-66121*":
-      tags:
-        - save
-    "<root>/*/B?TCPS-10127*":
       tags:
         - save
 "Spider-Man 3 (PS2)":
@@ -49704,24 +49738,24 @@
     "<root>/*/B?SLPS-20053*":
       tags:
         - save
-"Tenshou Gakuen Gekkou Hasumi (PS2)":
+"Tenshou Gakuen Gekkouroku (PS2)":
   files:
     "<root>/*/B?SLPM-66566*":
       tags:
         - save
-"Tenshou Gakuen Gekkouroku [Tokudane Price] (PS2)":
+"Tenshou Gakuen Gekkouroku [Asmik Tokudane Price] (PS2)":
   files:
     "<root>/*/B?SLPM-66906*":
       tags:
         - save
-"Tenshou Gakuen Gensouroku [Tokudane Price] (PS2)":
-  files:
-    "<root>/*/B?SLPM-66382*":
-      tags:
-        - save
-"Tenshou Gakuen Kensousoku (PS2)":
+"Tenshou Gakuen Gensouroku (PS2)":
   files:
     "<root>/*/B?SLPM-65598*":
+      tags:
+        - save
+"Tenshou Gakuen Gensouroku [Asmik Tokudane Price] (PS2)":
+  files:
+    "<root>/*/B?SLPM-66382*":
       tags:
         - save
 "Tentama - 1st Sunny Side [2800 Collection] (PS2)":
@@ -51449,15 +51483,17 @@
     "<root>/*/B?SCKA-20002*":
       tags:
         - save
-    "<root>/*/B?SLPS-20122*":
-      tags:
-        - save
     "<root>/*/B?SLUS-20219*":
       tags:
         - save
 "Time Crisis II [PlayStation2 the Best] (PS2)":
   files:
     "<root>/*/B?SLPS-73006*":
+      tags:
+        - save
+"Time Crisis II [Soft only] (PS2)":
+  files:
+    "<root>/*/B?SLPS-20122*":
       tags:
         - save
 "Time Crisis II [with Guncon 2] (PS2)":
@@ -52196,11 +52232,6 @@
     "<root>/*/B?SLUS-21375*":
       tags:
         - save
-"Torneko's Adventure 3 (PS2)":
-  files:
-    "<root>/*/B?SCPS-51013*":
-      tags:
-        - save
 "Toro to Kyuujitsu (PS2)":
   files:
     "<root>/*/B?SCPS-15015*":
@@ -52834,17 +52865,7 @@
     "<root>/*/B?SCUS-97621*":
       tags:
         - save
-"Typing Kengo 634 (PS2)":
-  files:
-    "<root>/*/B?SLPS-20163*":
-      tags:
-        - save
-"Typing Kengo 634 [with Keyboard] (PS2)":
-  files:
-    "<root>/*/B?SLPS-20162*":
-      tags:
-        - save
-"Typing Namidabashi - Ashita no Joe Touda [Standard Edition] (PS2)":
+"Typing Namidabashi - Ashita no Joe Touda [Soft only] (PS2)":
   files:
     "<root>/*/B?SLPS-20081*":
       tags:
@@ -52854,14 +52875,24 @@
     "<root>/*/B?SLPS-20080*":
       tags:
         - save
-"Typing Renai Hakusho - Boys Be... (PS2)":
+"Typing Renai Hakusho - Boys Be... [Soft only] (PS2)":
   files:
     "<root>/*/B?SLPS-20175*":
       tags:
         - save
-"Typing Renai Hakusho - Boys Be... [with KeyBoard] (PS2)":
+"Typing Renai Hakusho - Boys Be... [with USB KeyBoard] (PS2)":
   files:
     "<root>/*/B?SLPS-20174*":
+      tags:
+        - save
+"Typing Shinken Shoubu - Musashi no Ken [Soft only] (PS2)":
+  files:
+    "<root>/*/B?SLPS-20163*":
+      tags:
+        - save
+"Typing Shinken Shoubu - Musashi no Ken [with USB Keyboard] (PS2)":
+  files:
+    "<root>/*/B?SLPS-20162*":
       tags:
         - save
 "Typing of the Dead - Zombie Panic (PS2)":
@@ -53524,9 +53555,6 @@
     "<root>/*/B?SCES-50411*":
       tags:
         - save
-    "<root>/*/B?SCPS-55003*":
-      tags:
-        - save
     "<root>/*/B?SLPS-25077*":
       tags:
         - save
@@ -53535,6 +53563,9 @@
         - save
 "Vampire Night [PlayStation2 the Best] (PS2)":
   files:
+    "<root>/*/B?SCPS-55003*":
+      tags:
+        - save
     "<root>/*/B?SLPS-73412*":
       tags:
         - save
@@ -54379,7 +54410,7 @@
     "<root>/*/B?SCPS-15097*":
       tags:
         - save
-"Wanda to Kyozou [PlayStation 2 the Best Reprint] (PS2)":
+"Wanda to Kyozou [PlayStation2 the Best Reprint] (PS2)":
   files:
     "<root>/*/B?SCPS-19335*":
       tags:
@@ -54673,7 +54704,7 @@
     "<root>/*/B?SLPM-66078*":
       tags:
         - save
-"White Princess the Second [2800 Collection] (PS2)":
+"White Princess the Second - Yahari Ichizu ni Ittemo Soujanakutemo OK na Gotsugou-syugi Gakuen Adventure [2800 Collection] (PS2)":
   files:
     "<root>/*/B?SLPM-66588*":
       tags:
@@ -55574,7 +55605,7 @@
     "<root>/*/B?SLPM-65761*":
       tags:
         - save
-"World Tank Museum For Game - Toubu Sensen Success (PS2)":
+"World Tank Museum For Game - Toubu Sensen (PS2)":
   files:
     "<root>/*/B?SLPM-66135*":
       tags:
@@ -56075,11 +56106,6 @@
     "<root>/*/B?SLES-54784*":
       tags:
         - save
-"Ya to Hime Zankiko - Tsurugi no Maki [Limited Edition] (PS2)":
-  files:
-    "<root>/*/B?SLPM-66597*":
-      tags:
-        - save
 "Yakiniku Bugyou Bonfire! (PS2)":
   files:
     "<root>/*/B?SLPS-20287*":
@@ -56227,6 +56253,11 @@
 "Yatohime Zankikou (PS2)":
   files:
     "<root>/*/B?SLPM-66598*":
+      tags:
+        - save
+"Yatohime Zankikou [Limited Edition] (PS2)":
+  files:
+    "<root>/*/B?SLPM-66597*":
       tags:
         - save
 "Yinghua Dazhan V Episode 0 - Huangye de Shaonu Wushi (PS2)":
@@ -56397,11 +56428,6 @@
     "<root>/*/B?SLPS-25205*":
       tags:
         - save
-"Ys III - Wanderers from Ys (PS2)":
-  files:
-    "<root>/*/B?TCPS-10094*":
-      tags:
-        - save
 "Ys III - Wanderers from Ys [First Limited Edition] (PS2)":
   files:
     "<root>/*/B?TCPS-10109*":
@@ -56410,6 +56436,9 @@
 "Ys III - Wanderers from Ys [Limited Edition] (PS2)":
   files:
     "<root>/*/B?SLPM-62532*":
+      tags:
+        - save
+    "<root>/*/B?TCPS-10094*":
       tags:
         - save
 "Ys IV - Mask of the Sun - A New Theory (PS2)":
@@ -56451,11 +56480,6 @@
     "<root>/*/B?SCAJ-20088*":
       tags:
         - save
-"Yu-Gi-Oh Duel Monsters GX - Tag Force Evolution (PS2)":
-  files:
-    "<root>/*/B?SLPM-66915*":
-      tags:
-        - save
 "Yu-Gi-Oh! - The Duelists of the Roses (PS2)":
   files:
     "<root>/*/B?SLES-51579*":
@@ -56480,6 +56504,11 @@
     "<root>/*/B?SLPM-66066*":
       tags:
         - save
+"Yu-Gi-Oh! Duel Monsters GX - Tag Force Evolution (PS2)":
+  files:
+    "<root>/*/B?SLPM-66915*":
+      tags:
+        - save
 "Yu-Gi-Oh! GX - Tag Force Evolution (PS2)":
   files:
     "<root>/*/B?SLES-55017*":
@@ -56495,19 +56524,19 @@
     "<root>/*/B?SLPM-65050*":
       tags:
         - save
-"Yu-Gi-Oh! The Duelists of the Roses (PS2)":
-  files:
-    "<root>/*/B?SLUS-20515*":
-      tags:
-        - save
-"Yu-Gi-Oh!Shin Duel-Monsters 2 -Keishousaresshi Kioku [KONAMI Dendou Selection] (PS2)":
+"Yu-Gi-Oh! Shin Duel-Monsters 2 -Keishousaresshi Kioku [KONAMI Dendou Selection] (PS2)":
   files:
     "<root>/*/B?SLPM-65647*":
       tags:
         - save
-"Yu-Gi-Oh!Shin Duel-Monsters 2 -Keishousaresshi Kioku [KONAMI The BEST] (PS2)":
+"Yu-Gi-Oh! Shin Duel-Monsters 2 -Keishousaresshi Kioku [KONAMI The BEST] (PS2)":
   files:
     "<root>/*/B?SLPM-65222*":
+      tags:
+        - save
+"Yu-Gi-Oh! The Duelists of the Roses (PS2)":
+  files:
+    "<root>/*/B?SLUS-20515*":
       tags:
         - save
 "Yuki Gatari [Renewal Version] (PS2)":
@@ -56930,7 +56959,7 @@
     "<root>/*/B?SLPM-65663*":
       tags:
         - save
-"Zwei！！ [TAITO BEST] (PS2)":
+"Zwei!! [TAITO BEST] (PS2)":
   files:
     "<root>/*/B?SLPM-66102*":
       tags:
@@ -56994,12 +57023,12 @@
     "<root>/*/B?SLPM-66935*":
       tags:
         - save
-"xxxHolic - Shigatsu Tsuitachi no Izayoi Sowa (PS2)":
+"xxxHolic - Watanuki no Izayoi Sowa (PS2)":
   files:
     "<root>/*/B?SLPS-25803*":
       tags:
         - save
-"xxxHolic - Shigatsu Tsuitachi no Izayoi Sowa [Best Collection] (PS2)":
+"xxxHolic - Watanuki no Izayoi Sowa [Best Collection] (PS2)":
   files:
     "<root>/*/B?SLPS-25875*":
       tags:
