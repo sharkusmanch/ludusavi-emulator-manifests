@@ -14998,16 +14998,6 @@
     "<root>/*/B?SLPM-60243*":
       tags:
         - save
-"Full Metal Alchemist 2 - Curse of the Crimson Elixir (PS2)":
-  files:
-    "<root>/*/B?SLUS-21166*":
-      tags:
-        - save
-"Full Metal Alchemist and The Broken Angel (PS2)":
-  files:
-    "<root>/*/B?SLUS-20994*":
-      tags:
-        - save
 "Full Spectrum Warrior (PS2)":
   files:
     "<root>/*/B?SLES-53114*":
@@ -15045,6 +15035,16 @@
 "Fullmetal Alchemist - Dream Carnival (PS2)":
   files:
     "<root>/*/B?SLKA-25352*":
+      tags:
+        - save
+"Fullmetal Alchemist 2 - Curse of the Crimson Elixir (PS2)":
+  files:
+    "<root>/*/B?SLUS-21166*":
+      tags:
+        - save
+"Fullmetal Alchemist and The Broken Angel (PS2)":
+  files:
+    "<root>/*/B?SLUS-20994*":
       tags:
         - save
 "Funkmaster Flex - Digital Hitz Factory (PS2)":
@@ -18842,12 +18842,12 @@
     "<root>/*/B?SLUS-20826*":
       tags:
         - save
-"Harry Potter e La Camera dei Secreti (PS2)":
+"Harry Potter e La Camera dei Segreti (PS2)":
   files:
     "<root>/*/B?SLES-51196*":
       tags:
         - save
-"Harry Potter ea Camara dos Segredos (PS2)":
+"Harry Potter e a Camara dos Segredos (PS2)":
   files:
     "<root>/*/B?SLES-51219*":
       tags:
@@ -27087,7 +27087,7 @@
     "<root>/*/B?SLES-50906*":
       tags:
         - save
-"Masters of the Universe - He-Man - Defender of Greyskull (PS2)":
+"Masters of the Universe - He-Man - Defender of Grayskull (PS2)":
   files:
     "<root>/*/B?SLES-53035*":
       tags:
@@ -27103,9 +27103,17 @@
     "<root>/*/B?SLES-50872*":
       tags:
         - save
+    "<root>/*/B?SLUS-20335*":
+      tags:
+        - save
 "Mat Hoffman's Pro BMX 2 [Demo] (PS2)":
   files:
     "<root>/*/B?SLED-51186*":
+      tags:
+        - save
+"Mat Hoffman's Pro BMX 2 [Trade Demo] (PS2)":
+  files:
+    "<root>/*/B?SLUS-28014*":
       tags:
         - save
 "Mat Hoffman's Pro BMX 2003 (PS2)":
@@ -27131,16 +27139,6 @@
 "Matrix, The - Path of Neo (PS2)":
   files:
     "<root>/*/B?SLPM-66177*":
-      tags:
-        - save
-"Matt Hoffman's Pro BMX 2 (PS2)":
-  files:
-    "<root>/*/B?SLUS-20335*":
-      tags:
-        - save
-"Matt Hoffman's Pro BMX 2 [Trade Demo] (PS2)":
-  files:
-    "<root>/*/B?SLUS-28014*":
       tags:
         - save
 "Mawaza (PS2)":

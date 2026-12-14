@@ -474,6 +474,11 @@
     "<root>/ux0/user/*/savedata/PCSG01325":
       tags:
         - save
+"Ai Kiss Demo (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90337":
+      tags:
+        - save
 "Air Race Speed (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSB00996":
@@ -6317,7 +6322,7 @@
     "<root>/ux0/user/*/savedata/PCSG01297":
       tags:
         - save
-"IxSHE Tell 体験版 (Vita)":
+"IxSHE Tell Demo (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG90333":
       tags:
@@ -7115,8 +7120,6 @@
     "<root>/ux0/user/*/savedata/PCSE00670":
       tags:
         - save
-"LEGO Marvel's Avengers (Vita)":
-  files:
     "<root>/ux0/user/*/savedata/PCSG00836":
       tags:
         - save
@@ -7900,7 +7903,7 @@
     "<root>/ux0/user/*/savedata/PCSE00396":
       tags:
         - save
-"Mahou Shoujo Taisen Zanbatsu (Vita)":
+"Mahou Shoujo Taisen ZANBATSU (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00368":
       tags:
@@ -8373,12 +8376,14 @@
     "<root>/ux0/user/*/savedata/PCSG00378":
       tags:
         - save
+"Monster Hunter FRONTIER G (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSH00109":
+      tags:
+        - save
 "Monster Hunter Frontier G (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00350":
-      tags:
-        - save
-    "<root>/ux0/user/*/savedata/PCSH00109":
       tags:
         - save
 "Monster Monpiece (Vita)":
@@ -8696,6 +8701,11 @@
     "<root>/ux0/user/*/savedata/PCSD00076":
       tags:
         - save
+"NEW GAME! -THE CHALLENGE STAGE!- (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSH10101":
+      tags:
+        - save
 "NG (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG01204":
@@ -8914,11 +8924,6 @@
 "New Game! -The Challenge Stage!- (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00903":
-      tags:
-        - save
-"New Game! -The Challenge Stage!- Chinese Version (Vita)":
-  files:
-    "<root>/ux0/user/*/savedata/PCSH10101":
       tags:
         - save
 "New Little King's Story (Vita)":
@@ -11596,6 +11601,11 @@
     "<root>/ux0/user/*/savedata/PCSG00868":
       tags:
         - save
+"SWORD ART ONLINE: HOLLOW REALIZATION βeater's Player Edition (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90253":
+      tags:
+        - save
 "SaGa: Scarlet Grace (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00802":
@@ -11624,6 +11634,11 @@
 "Sakatsuku: Pro Soccer Club o Tsukurou! (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00198":
+      tags:
+        - save
+"Sakatsuku: Pro Soccer Club o Tsukurou! Demo (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90083":
       tags:
         - save
 "Saki Zenkoku Hen (Vita)":
@@ -12269,6 +12284,11 @@
 "Silverio Vendetta -Verse of Orpheus- (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00845":
+      tags:
+        - save
+"Silverio Vendetta -Verse of Orpheus- Demo (Vita)":
+  files:
+    "<root>/ux0/user/*/savedata/PCSG90219":
       tags:
         - save
 "Simple V Series Vol.2: The Tousou Highway Full Boost: Nagoya (Vita)":
@@ -14032,6 +14052,9 @@
     "<root>/ux0/user/*/savedata/PCSB00553":
       tags:
         - save
+    "<root>/ux0/user/*/savedata/PCSE00353":
+      tags:
+        - save
 "The Labyrinth of Grisaia -LE EDEN DE LA GRISAIA- (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG00508":
@@ -14116,11 +14139,6 @@
 "The Legend of Heroes: Zero no Kiseki Evolution Demo (Vita)":
   files:
     "<root>/ux0/user/*/savedata/PCSG90069":
-      tags:
-        - save
-"The Lego Movie Videogame (Vita)":
-  files:
-    "<root>/ux0/user/*/savedata/PCSE00353":
       tags:
         - save
 "The Long Reach (Vita)":

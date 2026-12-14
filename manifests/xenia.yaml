@@ -10230,6 +10230,20 @@
     "<root>/435607D8/profile":
       tags:
         - save
+"Deadliest Warrior (Xbox 360)":
+  files:
+    "<root>/*/58410A69/00000001":
+      tags:
+        - save
+    "<root>/*/58410A69/Headers/00000001":
+      tags:
+        - save
+    "<root>/58410A69/00000001":
+      tags:
+        - save
+    "<root>/58410A69/profile":
+      tags:
+        - save
 "Deadliest Warrior: Ancient Combat (Xbox 360)":
   files:
     "<root>/*/523207D7/00000001":
@@ -10270,20 +10284,6 @@
       tags:
         - save
     "<root>/58410B5C/profile":
-      tags:
-        - save
-"Deadliest Warriors (Xbox 360)":
-  files:
-    "<root>/*/58410A69/00000001":
-      tags:
-        - save
-    "<root>/*/58410A69/Headers/00000001":
-      tags:
-        - save
-    "<root>/58410A69/00000001":
-      tags:
-        - save
-    "<root>/58410A69/profile":
       tags:
         - save
 "Deadlight (Xbox 360)":
@@ -37144,7 +37144,7 @@
     "<root>/58411294/profile":
       tags:
         - save
-"Star Wars: The Clone Wars -- Republic Heroes (Xbox 360)":
+"Star Wars The Clone Wars: Republic Heroes (Xbox 360)":
   files:
     "<root>/*/4C4107E2/00000001":
       tags:
